@@ -1,14 +1,10 @@
-欢迎来到Piccolo引擎维基！
+各位探索者，欢迎来到Piccolo引擎维基！
 
-在这里你可以找到：
+接下来一段时间，我们会定期添加新页面介绍Piccolo引擎的方方面面，敬请关注！
 
-* [Piccolo引擎架构文档](https://github.com/BoomingTech/Piccolo/wiki/Piccolo%E5%BC%95%E6%93%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E6%9E%B6%E6%9E%84)
-* [Piccolo引擎添加新功能指南](https://github.com/BoomingTech/Piccolo/wiki/Piccolo%E5%BC%95%E6%93%8E%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%8A%9F%E8%83%BD%E6%8C%87%E5%8D%97)
-
-未来我们还会加入：
-* Piccolo引擎功能说明
-* Piccolo引擎API文档
-* Piccolo引擎编码规范
+目前已有页面：
+* [（一）工程结构与整体框架](https://github.com/BoomingTechDev/Pilot/wiki/1.-%E5%B7%A5%E7%A8%8B%E7%BB%93%E6%9E%84%E4%B8%8E%E6%95%B4%E4%BD%93%E6%A1%86%E6%9E%B6)
+* [（二）资产定义和数据组织](https://github.com/BoomingTechDev/Pilot/wiki/2.-%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%B9%89%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%84%E7%BB%87)
 
 所有文档中的代码块对应工程中的文件夹、文件名或者标识符。
 所有文档中游戏对象均简称为GO。
